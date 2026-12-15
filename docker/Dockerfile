@@ -15,7 +15,7 @@ RUN conda install -y -c conda-forge -c oddt \
     conda-forge::numpy=2.3.5 \
     conda-forge::pandas=3.1.2 \
     conda-forge::seaborn=0.13.2 \
-    conda-forge::termcolor=3.3.0 \
+    conda-forge::termcolor=3.4.0 \
     conda-forge::vina=1.2.7 \
     oddt::oddt=0.7
 RUN pip install --no-cache-dir \
